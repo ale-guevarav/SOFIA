@@ -20,3 +20,4 @@ Cámara del módulo ──► Alineación (CNN de Alignment/) ──► ceros de
 ```
 
 Todo se corre desde esta carpeta con el entorno de Python activado (ver la instalación en cada léeme). Un solo `.gitignore` en la raíz cubre todo el repositorio.
+Leer el Readme de cada carpeta (si tiene) para ver su funcionamiento y como ponerlo en marcha.
