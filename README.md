@@ -1,6 +1,8 @@
 # SOFIA
 ## Equipo 3
-### Integrantes: Juan Pablo Contreras Quiñones - Alejandro Amador Franco -Marco Heimdal Castro Magaña - Alejandra - María Alicia Vela Contreras 
+### Integrantes: 
+Juan Pablo Contreras Quiñones - Alejandro Amador Franco -Marco Heimdal Castro Magaña - Karen Alejandra Guevara Vasquez - María Alicia Vela Contreras 
+--------
 Superficie cinética de 16 unidades hexagonales (2 grados de libertad cada una) que responde a los gestos de una persona. Proyecto del Laboratorio de Desarrollo de Soluciones Tecnológicas, ITESO.
 
 | Carpeta | Qué tiene | Léeme |
