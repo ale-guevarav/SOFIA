@@ -12,6 +12,7 @@ Superficie cinética de 16 unidades hexagonales (2 grados de libertad cada una) 
 | `ESP32/` | Firmware del maestro (BLE + 16 unidades) y de los esclavos (RS-485/Modbus); prueba de ángulos al azar | [`ESP32/README.md`](ESP32/README.md) |
 | `Webots/` | Simulación de las 16 unidades (gemelo digital) y mundos del dataset de alineación | [`Webots/README.md`](Webots/README.md) |
 | `PCB/` | PCB de SOFIA (KiCad) | |
+| `cad/` | Piezas impresas: clip hexágono–tabla y soportes de los marcadores ArUco (STL + planos en PDF) | [`cad/README.md`](cad/README.md) |
 | `Paper-Latex/` | Papers y manual de usuario | |
 | `Respuesta revisores/` | Respuestas a los revisores de cada corte | |
 
